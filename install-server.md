@@ -1,1 +1,2 @@
-Save contents of NGCCMeFEC/server to /home/pi/ on the Pi which will act as the server.
+1. Clone the NGCCMeFEC to the home folder of the Pi
+'git clone git@github.com:potarf/NGCCMeFEC /home/pi/NGCCMeFEC'
